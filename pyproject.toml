@@ -1,0 +1,12 @@
+[tool.uv.workspace]
+members = [
+  "src/realtime",
+  "src/supabase"
+]
+
+[tool.uv.sources]
+realtime = { workspace = true }
+supabase = { workspace = true }
+
+[tool.pytest.ini_options]
+asyncio_mode = "auto"
